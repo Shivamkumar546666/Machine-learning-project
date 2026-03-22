@@ -1,0 +1,6 @@
+Date,Product,Region,Sales,Quantity,Price
+2024-01-01,A,North,100,2,50
+2024-01-02,B,South,200,4,50
+2024-01-03,C,East,150,3,50
+2024-01-04,A,West,300,6,50
+2024-01-05,B,North,250,5,50
